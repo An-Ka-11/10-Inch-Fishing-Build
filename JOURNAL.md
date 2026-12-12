@@ -2,7 +2,7 @@
 title: "Fishing 10 Build"
 author: "Anthony-Kang"
 description: "10 inch FPV drone built with customized parts to withstand a fishing environment."
-created_at: "2026-10-17"
+created: "2026-10-17"
 ---
 
 # October 17: Started assembling prebuilt parts and mapping out layout.
@@ -14,6 +14,12 @@ Spent the day assembling the drone frame with the extended feet and motors to ke
 ![Frame](10-17-photos/IMG_2313.jpg)
 
 **Total time spent: 1.82 hours**
+
+
+# October 22-23: Finished assembling and soldering electronics; also starting to CAD custom parts.
+
+Used the weekend to finish the drone's electrical wiring. now figuring out how and where to mount components. Taking inspiration from previous builds, I decided to put the ELRS receiver under the VTX and wire the immortal t antenna out so it can vertically mount to one of the outer standoffs. Also started thinking about how to mount the GPS so that it could stay far away from the VTX antenna. I used [vakolupaev's design]([url](https://www.printables.com/model/1227870-arm-protector-geprc-mark4-10-inch)) for the tpu arm protectors but just simply flipped it in the slicer and removed the top arm cover to make printing it easier. I also initially used [flooger88's leg design]([url](https://www.printables.com/model/1295126-mark4-10-legs)) for the drone legs, but after a crash on the drone's maiden flight with all 4 legs snapping off, I decided to CAD new ones myself with horizontal support.
+
 
 # FORMAT: Date: Short Description
 
