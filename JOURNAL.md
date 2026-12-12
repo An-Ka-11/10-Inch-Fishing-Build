@@ -44,7 +44,7 @@ Here are the measurements for the GPS, ELRS Receiver, and Top Plate:
 ![After](<11.7-8 photos/IMG_2494.png>)
 ![After](<11.7-8 photos/IMG_2495.png>)
 
-Apologies for the corrupted files, this was the best I could do with the deadlines so near.
+Apologies for the corrupted files, this was the best I could do with the deadlines so near. i will upload all of the CAD files soon.
 
 **Total time spent: 4.92 hours**
 
