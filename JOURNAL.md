@@ -18,8 +18,33 @@ Spent the day assembling the drone frame with the extended feet and motors to ke
 
 # November 7-8: Finished assembling and soldering electronics; also starting to CAD custom parts.
 
-Used the weekend to finish the drone's electrical wiring. now figuring out how and where to mount components. Taking inspiration from previous builds, I decided to put the ELRS receiver under the VTX and wire the immortal t antenna out so it can vertically mount to one of the outer standoffs. Also started thinking about how to mount the GPS so that it could stay far away from the VTX antenna. I used [vakolupaev's design]([url](https://www.printables.com/model/1227870-arm-protector-geprc-mark4-10-inch)) for the tpu arm protectors but just simply flipped it in the slicer and removed the top arm cover to make printing it easier. I also initially used [flooger88's leg design]([url](https://www.printables.com/model/1295126-mark4-10-legs)) for the drone legs, but after a crash on the drone's maiden flight with all 4 legs snapping off, I decided to CAD new ones myself with horizontal support.
+Used the weekend to finish the drone's electrical wiring.
 
+![Wiring](11.7-8-photos/IMG_2479.png)
+![Full Wiring](11.7-8-photos/IMG_2431.png)
+![Full Wiring](11.7-8-photos/IMG_2483.png)
+![Full Wiring](11.7-8-photos/IMG_2488.png)
+
+After cleaning boards with 99.99% technical grade alcohol, figuring out how and where to mount components. 
+
+![Before](11.7-8-photos/IMG_2473.png)
+![After](11.7-8-photos/IMG_2474.png)
+![Before](11.7-8-photos/IMG_2454.png)
+![After](11.7-8-photos/IMG_2458.png)
+![Before](11.7-8-photos/IMG_2443.png)
+![After](11.7-8-photos/IMG_2447.png)
+
+Taking inspiration from previous builds, I decided to put the ELRS receiver under the VTX and wire the immortal t antenna out so it can vertically mount to one of the outer standoffs. Also started thinking about how to mount the GPS so that it could stay far away from the VTX antenna. I used [vakolupaev's design]([url](https://www.printables.com/model/1227870-arm-protector-geprc-mark4-10-inch)) for the tpu arm protectors but just simply flipped it in the slicer and removed the top arm cover to make printing it easier. I also initially used [flooger88's leg design]([url](https://www.printables.com/model/1295126-mark4-10-legs)) for the drone legs, but after a crash on the drone's maiden flight with all 4 legs snapping off, I decided to CAD new ones myself with horizontal support.
+
+Here are the measurements for the GPS, ELRS Receiver, and Top Plate:
+
+![Before](11.7-8-photos/IMG_2454.png)
+![After](11.7-8-photos/IMG_2458.png)
+![Before](11.7-8-photos/IMG_2454.png)
+![After](11.7-8-photos/IMG_2458.png)
+![After](11.7-8-photos/IMG_2458.png)
+
+**Total time spent: **
 
 # FORMAT: Date: Short Description
 
