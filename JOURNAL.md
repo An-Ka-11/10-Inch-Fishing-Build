@@ -44,7 +44,7 @@ Here are the measurements for the GPS, ELRS Receiver, and Top Plate:
 ![After](<11.7-8 photos/IMG_2494.png>)
 ![After](<11.7-8 photos/IMG_2495.png>)
 
-**Total time spent: **
+**Total time spent: 4.92 hours**
 
 # FORMAT: Date: Short Description
 
