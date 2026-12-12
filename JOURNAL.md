@@ -38,11 +38,11 @@ Taking inspiration from previous builds, I decided to put the ELRS receiver unde
 
 Here are the measurements for the GPS, ELRS Receiver, and Top Plate:
 
-![Before](<11.7-8 photos/IMG_2454.png>)
-![After](<11.7-8 photos/IMG_2458.png>)
-![Before](<11.7-8 photos/IMG_2454.png>)
-![After](<11.7-8 photos/IMG_2458.png>)
-![After](<11.7-8 photos/IMG_2458.png>)
+![Before](<11.7-8 photos/IMG_2491.png>)
+![After](<11.7-8 photos/IMG_2492.png>)
+![Before](<11.7-8 photos/IMG_2493.png>)
+![After](<11.7-8 photos/IMG_2494.png>)
+![After](<11.7-8 photos/IMG_2495.png>)
 
 **Total time spent: **
 
