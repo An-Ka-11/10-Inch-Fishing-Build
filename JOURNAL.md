@@ -107,6 +107,17 @@ Last but not least, the side cover plates. I wanted to protect the central stack
 **Total time spent: 2.05 hours**
 
 
+# November 25: CADed legs and motor screw spacers
+
+I wanted to make my own legs that were a bit thicker to withstand some stronger impacts and have mounting points for side cross bracing to prevent them from splaying out, so I CADed them and mad ethe mounting points. All I have to do is CAD the cross braces. Also the motor screws were a bit too long so I had to make some spacers for that.
+
+![Legs](cad-photos/IMG_2694.png)
+![Spacer](cad-photos/IMG_2693.png)
+
+I also want to make the drone survive a brief splash in the surf if possible, so I am thinking to make the cross braces thicker to be able to slide a pool noodle over them to increase buoyancy and hopefully decrease the chance of losing the drone.
+
+**Total time spent: 2.64 hours**
+
 # FORMAT: Date: Short Description
 
 descriptions with images
