@@ -80,7 +80,7 @@ Measured the total length plus other dimensions for the top plate, as I wanted t
 
 Next was the capacitor holder, as I wanted to secure the capacitor so it would not move around in flight and potentially short out any electronics. This was fairly simple to CAD with the standoff and capacitor dimensions but I has to cut the tpu holder in half as the capacitor did not fit in the holder as it was too thick. 
 
-![Capacitor](cad-photos/22641.png)
+![Capacitor](cad-photos/224641.png)
 
 **Total time spent: 4.58 hours**
 
