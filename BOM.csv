@@ -1,10 +1,10 @@
 Part,Name,Purpose,Price_Bought,Link
-Frame,Mark 4 10 inch,The cheapest frame containing everything needed to make a budget dropper,24,https://www.aliexpress.us/item/3256811590904884.html
-Motors,4pcs Anoel 2812 900kv,The cheapest decent quality motors capable of spinning 10 inch props efficiently,48,https://www.aliexpress.us/item/3256808132844670.html
-Stack,GEPRC TAKER f722 BT 60a,Quality reliable stack with plenty of amperage and processing power and wireless tuning function,70,https://geprc.com/product/taker-f722-bt-8bit-60a-stack/
-Receiver,JHEMCU ExpressLRS RX24T,Cheapest functional ELRS 2.4g receiver,8,https://www.aliexpress.us/item/3256809024455895.html
-Camera,Caddx Ant Nano,Small camera that I had laying around,15,https://www.aliexpress.us/item/3256810563365192.html
-Propellers,2 pcs Gemfan 10x4.5 MR Carbon Fiber Nylon Composite,Cheapest reliable bi blade stiff props on Aliexpress,10,https://www.aliexpress.us/item/3256811854595402.html
-GPS,HGLRC M100 5883,M10 GPS with magnetometer(compass) to use the new pos and alt hold functions in Betaflight,20,https://www.aliexpress.us/item/3256812579754517.html
-VTX,DarwinFPV 1.2w 5.8ghz,Took it off of my broken Babyape Pro V3 to use,40,https://darwinfpv.com/products/darwinfpv-5-8g-40ch-400mw-800mw-1200mw-baby-ape-vtx
-Battery Cells,BTCap 42P,1 pc 4200mah tabless 21700 cells,4,https://imrbatteries.com/products/btcap-42p-21700-4200mah-70a-battery
+Frame,Mark 4 10 inch,The cheapest frame containing everything needed to make a budget dropper,24,https://www.aliexpress.us/item/3256811590904884.html 
+Motors,4pcs Anoel 2812 900kv,The cheapest decent quality motors capable of spinning 10 inch props efficiently,48,https://www.aliexpress.us/item/3256808132844670.html 
+Stack,GEPRC TAKER f722 BT 60a,Quality reliable stack with plenty of amperage and processing power and wireless tuning function,70,https://geprc.com/product/taker-f722-bt-8bit-60a-stack/ 
+Receiver,JHEMCU ExpressLRS RX24T,Cheapest functional ELRS 2.4g receiver,8,https://www.aliexpress.us/item/3256809024455895.html 
+Camera,Caddx Ant Nano,Small camera that I had laying around,15,https://www.aliexpress.us/item/3256810563365192.html 
+Propellers,2 pcs Gemfan 10x4.5 MR Carbon Fiber Nylon Composite,Cheapest reliable bi blade stiff props on Aliexpress,10,https://www.aliexpress.us/item/3256811854595402.html 
+GPS,HGLRC M100 5883,M10 GPS with magnetometer(compass) to use the new pos and alt hold functions in Betaflight,20,https://www.aliexpress.us/item/3256812579754517.html 
+VTX,DarwinFPV 1.2w 5.8ghz,Took it off of my broken Babyape Pro V3 to use,40,https://darwinfpv.com/products/darwinfpv-5-8g-40ch-400mw-800mw-1200mw-baby-ape-vtx 
+Battery Cells,BTCap 42P,1 pc 4200mah tabless 21700 cells,4,https://imrbatteries.com/products/btcap-42p-21700-4200mah-70a-battery 
