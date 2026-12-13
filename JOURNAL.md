@@ -47,17 +47,64 @@ Apologies for the corrupted files, this was the best I could do with the deadlin
 **Total time spent: 4.92 hours**
 
 
-# November 9: CADed the Antenna Holder and ELRS Holder
+# November 20: CADed the Antenna Holder and ELRS Holder
 
 Measured the distances for the rear standoffs of the Mark 4 10 inch frame and I wanted to reuse a 15cm rhcp Foxeer Lollipop V4 SMA 90 degrees antenna laying around, so I designed the antenna mount off of that. It needed to be screwed in by hand so I created a space in between with a little claw shape to hold the 90 degree antenna in place.
 
-![Antenna_Holder](cad-photos/244623.png)
+![Antenna_Holder](cad-photos/224623.png)
 
 For the ELRS receiver holder I wanted to make a stackable design where the antenna would mount towards the middle of the pod to increase clearance between the propellers and the antenna, so I made a little slot for the data and power wires to go under the receiver and up, and a hole for the antenna to protrude out of the side to the mount. I only finished the bottom and the wire holders today. 
 
 ![Receiver_Bottom](cad-photos/IMG_2683.png)
 
 **Total time spent: 1.62 hours**
+
+
+# November 21: Finished CADing ELRS receiver holder
+
+Finished measuring and CADing the receiver box and the cover for it, measuring its dimensions in mm. I made it so that it fit perfectly, with literally no room to spare. The antenna is well covered and not strained. Also, the entire receiver box is kind of bulky as it is around 10mm in height, but the VTX I am using is not a thick one with a heatsink; it is a DarwinFPV 1.2w 5.8ghz vtx. I am slightly worried about the sharp curve in the receiver wires affecting any power input, but it should be fine because I filleted the edges to let the wires flow upward. It is also fairly easy to take the box back apart as it is stacked on the 4 screws. 
+
+![Receiver_main](cad-photos/224709.png)
+![Receiver_top](cad-photos/224700.png)
+
+**Total time spent: 1.04 hours**
+
+
+# November 22: Started CADing the top GPS front mount and the capacitor holder.
+
+Measured the total length plus other dimensions for the top plate, as I wanted to make a full top layer of thin tpu to help the battery stay in place as well as protect the carbon fiber from anything. The GPS I also wanted to slant it and keep it clean so I made an undercut to the mount and integrated the cutouts in the carbon fiber to route the wires into the drone cleanly without sticking out of the front. This took a lot of time and effort as the design was fairly complicated.
+
+![Top_Plate](cad-photos/IMG_2685.png)
+![Top_Plate](cad-photos/IMG_2686.png)
+![Top_Plate](cad-photos/IMG_2687.png)
+
+Next was the capacitor holder, as I wanted to secure the capacitor so it would not move around in flight and potentially short out any electronics. This was fairly simple to CAD with the standoff and capacitor dimensions but I has to cut the tpu holder in half as the capacitor did not fit in the holder as it was too thick. 
+
+![Capacitor](cad-photos/22641.png)
+
+**Total time spent: 4.58 hours**
+
+
+# November 23: CADed the side cover plates, bottom facing camera mount, motor wire covers and the battery holder.
+
+I wanted to have the camera facing down so that I could see the bait drop into the ocean below and potentially line up my drops with something in the water, so I CADed that, aligning with the capacitor mount holes in the sides of the bottom carbon fiber cutout.
+
+![Camera_mount](cad-photos/IMG_2688.png)
+
+Next was the battery holder, which I lined up to the standoff holes. I wanted to add a toughened holder for the battery to ensure safety and reliability, designing it to fit a 21700 6s 1p pack in a 2x3 config. 
+
+![BatteryHolder](cad-photos/IMG_2689.png)
+
+Then was a harder CAD: The motor wire covers. these had to be thin as they were long and cover the motors, as well as keep the drone sleek and streamlined. I decided to dimension the covers based off of the arm thickness and width and sized it up a bit to compensate for the motor wires. I added mounting holes for the side arm tensioning for those screws to hold the covers in place, and some e-tape or velcro for the other ends. 
+
+![WireCovers](cad-photos/IMG_2690.png)
+
+Last but not least, the side cover plates. I wanted to protect the central stack and vtx in the drone with something that covered the sides by mounting to the standoffs, and have holes and cutouts for the motor wires and usb cable. You need to stretch it a bit to fit, but the tensioned design helps the covers not flap around. Also designed a sliding insert to cover the usb hole when not in use.
+
+![SideCovers](cad-photos/IMG_2692.png)
+![Pin](cad-photos/IMG_2691.png)
+
+**Total time spent: 2.05 hours**
 
 
 # FORMAT: Date: Short Description
