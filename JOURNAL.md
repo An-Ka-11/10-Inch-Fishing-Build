@@ -121,7 +121,7 @@ I also want to make the drone survive a brief splash in the surf if possible, so
 
 # December 4: CADed the front and side braces for the legs
 
-The side and front braces look very heavy, but they are hollow and have thin walls. I had to measure the pool noodle to be able to make the brace thick enough to have it friction-fitted to not slip and flutter around. The braces will be mounted using M3x8mm socket head screws to the legs, which will have M3 brass heat inserts in them. The bracing really helped keep the legs stable and the pool noodle looks like it will help me make softer landings. Also, the pool noodles are touching the ground with the legs, so the drone's footprint is more like a U-shape than 4 pins. The front brace was too large to print on my 20x20cm 3d printer so I had to cut it in half and make pins to superglue it together.
+The side and front braces look very heavy, but they are hollow and have thin walls. I had to measure the pool noodle to be able to make the brace thick enough to have it friction-fitted to not slip and flutter around. The braces will be mounted using M3x8mm socket head screws to the legs, which will have M3 brass heat inserts in them. The bracing really helped keep the legs stable and the pool noodle looks like it will help me make softer landings. Also, the pool noodles are touching the ground with the legs, so the drone's footprint is more like a U-shape than 4 pins. The front brace was too large to print on my 20x20cm 3d printer so I had to cut it in half and make pins to superglue it together. I will post the final build soon along with the first passive release mechanism design.
 
 ![Front](cad-photos/224745.png)
 ![Side](cad-photos/224759.png)
