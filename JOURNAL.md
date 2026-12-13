@@ -20,10 +20,10 @@ Spent the day assembling the drone frame with the extended feet and motors to ke
 
 Used the weekend to finish the drone's electrical wiring.
 
-![Wiring](11-7-8-photos/IMG_2479.png)
-![Full Wiring](11-7-8-photos/IMG_2431.png)
-![Full Wiring](11-7-8-photos/IMG_2483.png)
-![Full Wiring](11-7-8-photos/IMG_2488.png)
+![Wiring](11-7-8-photos/IMG_2479.png)https://github.com/An-Ka-11/10-Inch-Fishing-Build/blob/main/11-7-8-photos/IMG_2479.png
+![Full Wiring](11-7-8-photos/IMG_2431.png)https://github.com/An-Ka-11/10-Inch-Fishing-Build/blob/main/11-7-8-photos/IMG_2431.png
+![Full Wiring](11-7-8-photos/IMG_2483.png)https://github.com/An-Ka-11/10-Inch-Fishing-Build/blob/main/11-7-8-photos/IMG_2483.png
+![Full Wiring](11-7-8-photos/IMG_2488.png)https://github.com/An-Ka-11/10-Inch-Fishing-Build/blob/main/11-7-8-photos/IMG_2488.png
 
 After cleaning boards with 99.99% technical grade alcohol, figuring out how and where to mount components. 
 
