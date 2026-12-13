@@ -46,6 +46,20 @@ Apologies for the corrupted files, this was the best I could do with the deadlin
 
 **Total time spent: 4.92 hours**
 
+
+# November 9: CADded Antenna Holder and ELRS Holder
+
+Measured the distances for the rear standoffs of the Mark 4 10 inch frame and I wanted to reuse a 15cm rhcp Foxeer Lollipop V4 SMA 90 degrees antenna laying around, so I designed the antenna mount off of that. It needed to be screwed in by hand so I created a space in between with a little claw shape to hold the 90 degree antenna in place.
+
+![Antenna_Holder](cad-photos/IMG_0000.png)
+
+For the ELRS receiver holder I wanted to make a stackable design where the antenna would mount towards the middle of the pod to increase clearance between the propellers and the antenna, so I made a little slot for the data and power wires to go under the receiver and up, and a hole for the antenna to protrude out of the side to the mount. I only finished the bottom and the wire holders today. 
+
+![Receiver_Bottom](cad-photos/IMG_0000.png)
+
+**Total time spent: 1.62 hours**
+
+
 # FORMAT: Date: Short Description
 
 descriptions with images
