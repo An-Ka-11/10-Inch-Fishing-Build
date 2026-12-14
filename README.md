@@ -40,9 +40,9 @@ Drone Wiring:
 The CAD models were quite extensive- a lot of custom designing as most designs off of the internet are for racing FPV drones.
 Here is the payload mechanism:
 
-![Wiring](cad-photos/163946.png)
-![Wiring](cad-photos/163957.png)
-![Wiring](cad-photos/164010.png)
+![cad](cad-photos/163946.png)
+![cad](cad-photos/163957.png)
+![cad](cad-photos/164010.png)
 
 
 # Firmware:
