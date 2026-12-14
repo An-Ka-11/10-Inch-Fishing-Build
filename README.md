@@ -44,3 +44,6 @@ Here is the payload mechanism:
 ![Wiring](cad-photos/163957.png)
 ![Wiring](cad-photos/164010.png)
 
+
+# Firmware:
+After testing and flying the drone I will upload my drone's Betaflight configuration soon!
