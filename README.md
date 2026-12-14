@@ -1,6 +1,19 @@
 # 10-Inch-Fishing-Build
 Creating a 10 inch FPV drone from scratch and modding it with necessary tpu models and waterproofing to be able to withstand the heavy sea spray and sand of the surf.
 
+I decided to do this project as I love to fish but have recently moved to surf fishing. It is incredibly frustrating to not be able to cast where you want to because it is too far away, and prebuilt fishing drones are thousands, if not tens of thousands, of dollars. I wanted to create a fishing drone with similar capabilities:
+-Over 20 min flight time
+-High bait payload capacity
+-High wind resistance
+-MOST IMPORTANTLY: CHEAPER than buying one myself.
+
+The total cost of the drone itself was ~$300, but the cost to get batteries and battery making equipment was ~$150. Still cheaper than buying a prebuilt. By custom spot welding my own 21700 packs, I saved a lot of money by one pack costing about $24 in raw cells and ~$30 per fully built pack. 
+
+Payload Mechanisms:
+I wanted to make 2 mechanisms:
+1. A passive mechanism where the user back on shore pulls the fishing line off an angled ramp under the drone, so when the drone is tilted forward and flying the line doesn't come off. When the drone is stationary, however, the line should slide right off.
+2. A servo-controlled mechanism that either tilted the previous mechanism upwards more to ensure it did not fall off prematurely and tilted it way down so the used did not have to tug it off, or literally a pin mechanism that released the bait straight off.
+
 #BOM:
 The BOM is listed in the repo as BOM.csv
 
