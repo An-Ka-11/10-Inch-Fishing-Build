@@ -28,3 +28,10 @@ Drone Wiring:
 5. Motors - Any order on the pads is ok, I did shortest to the closest and longest to the farthest.
 ![Wiring](11-7-8-photos/IMG_2483.png)
 ![Wiring](11-7-8-photos/IMG_2487.png)
+
+
+#3D Models:
+The CAD models were quite extensive- a lot of custom designing as most designs off of the internet are for racing FPV drones.
+Here is the payload mechanism:
+![Holder](cad-photos/IMG_2487.png)
+![Attachment](cad-photos/IMG_2487.png)
