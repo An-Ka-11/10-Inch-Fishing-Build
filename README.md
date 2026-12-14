@@ -33,6 +33,7 @@ Drone Wiring:
 #3D Models:
 The CAD models were quite extensive- a lot of custom designing as most designs off of the internet are for racing FPV drones.
 Here is the payload mechanism:
+
 <img width="346" height="192" alt="164010" src="https://github.com/user-attachments/assets/f4913844-cd10-4069-af49-38228e7d5c44" />
 <img width="303" height="400" alt="163957" src="https://github.com/user-attachments/assets/86fcbb7a-f802-45d0-8518-d7f8f1e97522" />
 <img width="360" height="287" alt="163946" src="https://github.com/user-attachments/assets/34d5f3e1-d56f-4b23-8fb4-d1644c0bb649" />
