@@ -21,5 +21,10 @@ UPDATE 12/13/26:
 The drone looks pretty much finished with its passive release mechanism, and all I need to do now is spot weld the 21700 packs and tune the alt and pos hold.
 
 Drone Wiring:
+1. VTX - Super simple, just the 5v and gnd to a 5v and gnd pad on the fc and the vtd going to vtx on fc and cam going to camin on fc.
+2. Camera - 5v to 5v gnd to gnd and vid to vidout on fc.
+3. GPS - 5v to 5v gnd to gnd tx to r5 rx to t5 SCL to t3 SDA to r3.
+4. Receiver(ELRS) - 5v to 5v gnd to gnd tx to rx rx to tx.
+5. Motors - Any order on the pads is ok, I did shortest to the closest and longest to the farthest.
 ![Wiring](11-7-8-photos/IMG_2483.png)
 ![Wiring](11-7-8-photos/IMG_2487.png)
