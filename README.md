@@ -2,9 +2,13 @@
 Creating a 10 inch FPV drone from scratch and modding it with necessary tpu models and waterproofing to be able to withstand the heavy sea spray and sand of the surf.
 
 I decided to do this project as I love to fish but have recently moved to surf fishing. It is incredibly frustrating to not be able to cast where you want to because it is too far away, and prebuilt fishing drones are thousands, if not tens of thousands, of dollars. I wanted to create a fishing drone with similar capabilities:
+
 -Over 20 min flight time
+
 -High bait payload capacity
+
 -High wind resistance
+
 -MOST IMPORTANTLY: CHEAPER than buying one myself.
 
 The total cost of the drone itself was ~$300, but the cost to get batteries and battery making equipment was ~$150. Still cheaper than buying a prebuilt. By custom spot welding my own 21700 packs, I saved a lot of money by one pack costing about $24 in raw cells and ~$30 per fully built pack. 
