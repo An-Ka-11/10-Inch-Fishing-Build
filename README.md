@@ -1,4 +1,6 @@
 # 10-Inch-Fishing-Build
+![FINAL_Build](donedrone/IMG_2705.png)
+
 Creating a 10 inch FPV drone from scratch and modding it with necessary tpu models and waterproofing to be able to withstand the heavy sea spray and sand of the surf.
 
 I decided to do this project as I love to fish but have recently moved to surf fishing. It is incredibly frustrating to not be able to cast where you want to because it is too far away, and prebuilt fishing drones are thousands, if not tens of thousands, of dollars. I wanted to create a fishing drone with similar capabilities:
