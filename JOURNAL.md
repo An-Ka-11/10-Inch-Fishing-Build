@@ -128,3 +128,14 @@ The side and front braces look very heavy, but they are hollow and have thin wal
 ![Pin](cad-photos/224752.png)
 
 **Total time spent: 2.02 hours**
+
+
+# December 6: CADed the passive release mechanism
+
+Finally made the mechanism by mounting the holding plate to the bottom carbon fiber motor plate where there are holes to reach the inner stack screws, and made the mechanism a bit extended down from the frame to ensure that the payload would not hit the propellers when sliding out. The bottom holder is like an angled prong, almost like a forklift, but with the prongs angled inwards to hold the weight centered. The angle that it is angled upwards is 15 degrees, with the gap between the two prongs being 10mm.
+
+![Payload](cad-photos/163946.png)
+![Payload](cad-photos/163957.png)
+![Payload](cad-photos/164010.png)
+
+**Total time spent: 1.82 hrs**
