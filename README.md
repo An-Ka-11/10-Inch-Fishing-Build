@@ -14,7 +14,7 @@ I wanted to make 2 mechanisms:
 1. A passive mechanism where the user back on shore pulls the fishing line off an angled ramp under the drone, so when the drone is tilted forward and flying the line doesn't come off. When the drone is stationary, however, the line should slide right off.
 2. A servo-controlled mechanism that either tilted the previous mechanism upwards more to ensure it did not fall off prematurely and tilted it way down so the used did not have to tug it off, or literally a pin mechanism that released the bait straight off.
 
-#BOM:
+# BOM:
 The BOM is listed in the repo as BOM.csv
 
 UPDATE 12/13/26:
@@ -30,12 +30,12 @@ Drone Wiring:
 ![Wiring](11-7-8-photos/IMG_2487.png)
 
 
-#3D Models:
+# 3D Models:
 The CAD models were quite extensive- a lot of custom designing as most designs off of the internet are for racing FPV drones.
 Here is the payload mechanism:
 
-<img width="346" height="192" alt="164010" src="https://github.com/user-attachments/assets/f4913844-cd10-4069-af49-38228e7d5c44" />
-<img width="303" height="400" alt="163957" src="https://github.com/user-attachments/assets/86fcbb7a-f802-45d0-8518-d7f8f1e97522" />
-<img width="360" height="287" alt="163946" src="https://github.com/user-attachments/assets/34d5f3e1-d56f-4b23-8fb4-d1644c0bb649" />
+<img width="346" height="192" alt="164010" src="https://github.com/user-attachments/assets/4cdacae7-a208-4555-b8b3-8187b4ef30e4" />
+<img width="303" height="400" alt="163957" src="https://github.com/user-attachments/assets/730505d1-2877-4636-8fde-f4b8412d2c1b" />
+<img width="360" height="287" alt="163946" src="https://github.com/user-attachments/assets/42df91d6-53f8-4d51-a03d-fc7429863d0f" />
 
 
