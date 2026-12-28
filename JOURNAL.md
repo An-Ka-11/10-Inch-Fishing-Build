@@ -149,6 +149,6 @@ Got Betaflight running and the drone all set up in it's basic PIDs and filters, 
 
 ![drone](donedrone/IMG_2705.png)
 ![drone](donedrone/IMG_2706.png)
-[Watch clip](../donedrone/IMG_2664.MOV)
+[Watch clip](donedrone/IMG_2664.MOV)
 
 **Total time spent: 3.73 hrs**
