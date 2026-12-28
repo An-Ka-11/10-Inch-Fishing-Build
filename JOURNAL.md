@@ -141,3 +141,13 @@ Finally made the mechanism by mounting the holding plate to the bottom carbon fi
 ![Payload](cad-photos/164010.png)
 
 **Total time spent: 1.82 hrs**
+
+
+# December 13: Tried some test flights as well as assembling and attaching the payload mechanism
+
+Got Betaflight running and the drone all set up in it's basic PIDs and filters, and just sent it up and it hovers beautifully! Though it is far from finished I think that this is a perfect milestone of the first successful flight! After getting it off of the ground I tried some throttle blips and moving around and it performs pretty well, maybe even a 5:1 thrust to weight ratio. It was a little bit unstable in large swoops but it may have been from the front brace only being there and not the sides, so it swinging around messing with the flight controller. After attaching the side braces it seems much sturdier now. The drone looks sooooo good!
+
+![drone](donedrone/IMG_2705.png)
+![drone](donedrone/IMG_2706.png)
+
+**Total time spent: 3.73 hrs**
